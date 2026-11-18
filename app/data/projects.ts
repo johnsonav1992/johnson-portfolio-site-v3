@@ -122,7 +122,7 @@ const largeProjects: ProjectItem[] = [
     name: 'Cocktail Central App',
     route: 'cocktailcentral',
     image: 'cocktail-central-screenshot.png',
-    prodLink: 'https://cocktail-central.up.railway.app/',
+    repoLink: 'https://github.com/johnsonav1992/cocktail-app',
     videoLink: 'https://www.youtube.com/watch?v=uLWQw6ePprc',
     technologies: ['JavaScript', 'HTML', 'CSS', 'jQuery', 'Node.js', 'Express', 'postgreSQL'],
     description:
