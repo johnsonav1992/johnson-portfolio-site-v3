@@ -26,7 +26,7 @@ Attaches a typed DOM event handler. The handler receives the event and an `Abort
 when the handler is re-entered or the component is removed — this prevents race conditions:
 
 ```tsx
-<input
+;<input
   mix={on('input', async (event, signal) => {
     let query = event.currentTarget.value
     loading = true
@@ -61,7 +61,7 @@ document. Supports pseudo-selectors, pseudo-elements, attribute selectors, desce
 media queries using `&` to reference the current element:
 
 ```tsx
-<button
+;<button
   mix={css({
     color: 'white',
     backgroundColor: 'blue',
@@ -85,7 +85,7 @@ change often. Prefer CSS nested selectors for parent-state-affects-children over
 state in JavaScript:
 
 ```tsx
-<div
+;<div
   mix={css({
     backgroundColor: 'blue', // static
     '&:hover': { '& .title': { color: 'blue' } }, // parent hover → child
@@ -120,7 +120,7 @@ Adds client-side navigation behavior to any element. Makes non-anchor elements b
 navigation links:
 
 ```tsx
-<article mix={link('/courses/intro')}>
+;<article mix={link('/courses/intro')}>
   <h3>Introduction</h3>
 </article>
 ```
@@ -134,7 +134,7 @@ Use native DOM events directly with `on(...)`. For buttons and links, `click` al
 keyboard activation when the element has the right semantics:
 
 ```tsx
-<button mix={on('click', () => doAction())}>Action</button>
+;<button mix={on('click', () => doAction())}>Action</button>
 ```
 
 For gesture-specific behavior, compose the pointer or keyboard events the interaction actually
@@ -172,7 +172,7 @@ Sets HTML attributes through the mixin system.
 Animates an element when it is inserted into the DOM. Config specifies the **starting** style:
 
 ```tsx
-<div mix={animateEntrance({ opacity: 0, transform: 'translateY(8px)', duration: 180 })} />
+;<div mix={animateEntrance({ opacity: 0, transform: 'translateY(8px)', duration: 180 })} />
 ```
 
 ### `animateExit(config)`
@@ -184,7 +184,7 @@ in the DOM until the animation completes:
 {
   isVisible && (
     <div
-      key="panel"
+      key='panel'
       mix={[
         animateEntrance({ opacity: 0, transform: 'scale(0.98)', ...spring('smooth') }),
         animateExit({ opacity: 0, duration: 120, easing: 'ease-in' }),
@@ -201,7 +201,10 @@ Animates layout changes (position/size) using FLIP-style transforms:
 ```tsx
 {
   items.map((item) => (
-    <li key={item.id} mix={animateLayout({ duration: 220, easing: 'ease-out' })} />
+    <li
+      key={item.id}
+      mix={animateLayout({ duration: 220, easing: 'ease-out' })}
+    />
   ))
 }
 ```

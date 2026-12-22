@@ -161,8 +161,14 @@ import { Frame } from 'remix/component'
 function App() {
   return () => (
     <div>
-      <Frame src="/sidebar" fallback={<div>Loading...</div>} />
-      <Frame name="main" src="/main-content" />
+      <Frame
+        src='/sidebar'
+        fallback={<div>Loading...</div>}
+      />
+      <Frame
+        name='main'
+        src='/main-content'
+      />
     </div>
   )
 }
@@ -282,8 +288,14 @@ function App() {
     <html>
       <head>
         <title>Dashboard</title>
-        <meta name="description" content="Team dashboard" />
-        <link rel="stylesheet" href="/styles/app.css" />
+        <meta
+          name='description'
+          content='Team dashboard'
+        />
+        <link
+          rel='stylesheet'
+          href='/styles/app.css'
+        />
       </head>
       <body>
         <main>...</main>

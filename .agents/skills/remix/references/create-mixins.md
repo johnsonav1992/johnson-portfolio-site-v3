@@ -54,7 +54,10 @@ let myMixin = createMixin<HTMLElement>((handle) => {
 
 ```tsx
 let withTitle = createMixin((handle) => (title: string, props: { title?: string }) => (
-  <handle.element {...props} title={title} />
+  <handle.element
+    {...props}
+    title={title}
+  />
 ))
 ```
 
@@ -147,7 +150,7 @@ export let dragRelease = createMixin<HTMLElement>((handle) => {
 Consume it:
 
 ```tsx
-<div
+;<div
   mix={[
     dragRelease(),
     on(dragReleaseType, (event) => {

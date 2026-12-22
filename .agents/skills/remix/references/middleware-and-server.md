@@ -210,6 +210,7 @@ Middleware can be applied at three levels:
    ```
 
 3. **Action-level** — runs for a single route:
+
    ```typescript
    router.get(routes.account, {
      middleware: [requireAuth()],

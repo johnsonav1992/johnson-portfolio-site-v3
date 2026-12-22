@@ -160,7 +160,10 @@ function LabeledInput(handle: Handle) {
   return () => (
     <div>
       <label htmlFor={handle.id}>Name</label>
-      <input id={handle.id} type="text" />
+      <input
+        id={handle.id}
+        type='text'
+      />
     </div>
   )
 }
