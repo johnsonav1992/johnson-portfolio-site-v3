@@ -16,17 +16,17 @@
   },
   "dependencies": {
     "@remix-run/ui": "^0.13.0",
-    "nodemailer": "^10.2.1",
-    "remix": "^3.1.0",
-    "tsx": "^4.23.12"
+    "nodemailer": "^10.6.11",
+    "remix": "^3.5.0",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.10",
-    "@netlify/functions": "^6.0.0",
-    "@types/node": "^26.3.0",
-    "@types/nodemailer": "^8.0.1",
-    "playwright": "^1.62.1",
-    "typescript": "^7.0.2"
+    "@biomejs/biome": "^2.6.11",
+    "@netlify/functions": "^6.2.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "esbuild": "0.28.1"

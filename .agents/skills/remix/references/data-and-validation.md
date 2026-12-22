@@ -287,7 +287,7 @@ the context system. This also lets `methodOverride()` and CSRF middleware work u
 import { formData } from 'remix/form-data-middleware'
 
 let router = createRouter({
-  middleware: [, /* ... */ formData() /* ... */],
+  middleware: [/* ... */ , formData() /* ... */],
 })
 
 // In an action:

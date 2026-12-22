@@ -21,7 +21,7 @@ Animates an element when inserted. Config specifies the **starting** style the e
 **from**:
 
 ```tsx
-<div
+;<div
   mix={animateEntrance({
     opacity: 0,
     transform: 'translateY(8px)',
@@ -39,7 +39,7 @@ Animates an element when removed. Config specifies the **ending** style the elem
 {
   isVisible && (
     <div
-      key="panel"
+      key='panel'
       mix={[
         animateEntrance({ opacity: 0, transform: 'scale(0.98)', ...spring('smooth') }),
         animateExit({ opacity: 0, duration: 120, easing: 'ease-in' }),
@@ -56,7 +56,10 @@ Animates layout changes (position/size) using FLIP-style transforms:
 ```tsx
 {
   items.map((item) => (
-    <li key={item.id} mix={animateLayout({ ...spring({ duration: 500, bounce: 0.2 }) })} />
+    <li
+      key={item.id}
+      mix={animateLayout({ ...spring({ duration: 500, bounce: 0.2 }) })}
+    />
   ))
 }
 ```
@@ -67,8 +70,8 @@ include scale projection for size changes).
 ### Combining mixins
 
 ```tsx
-<div
-  key="card"
+;<div
+  key='card'
   mix={[
     animateEntrance({ opacity: 0, transform: 'scale(0.95)', ...spring('snappy') }),
     animateExit({ opacity: 0, transform: 'scale(0.98)', duration: 120, easing: 'ease-in' }),
@@ -80,11 +83,17 @@ include scale projection for size changes).
 ### Shared-layout swap
 
 ```tsx
-<div mix={css({ display: 'grid', '& > *': { gridArea: '1 / 1' } })}>
+;<div mix={css({ display: 'grid', '& > *': { gridArea: '1 / 1' } })}>
   {stateA ? (
-    <div key="a" mix={[animateEntrance({ opacity: 0 }), animateExit({ opacity: 0 })]} />
+    <div
+      key='a'
+      mix={[animateEntrance({ opacity: 0 }), animateExit({ opacity: 0 })]}
+    />
   ) : (
-    <div key="b" mix={[animateEntrance({ opacity: 0 }), animateExit({ opacity: 0 })]} />
+    <div
+      key='b'
+      mix={[animateEntrance({ opacity: 0 }), animateExit({ opacity: 0 })]}
+    />
   )}
 </div>
 ```
